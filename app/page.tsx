@@ -102,9 +102,9 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.16}>
             <div className="contact-rows">
-              <a className="contact-row" href="mailto:aashrithaatimyala@gmail.com">
+              <a className="contact-row" href="mailto:atimyalaaashritha@gmail.com">
                 <span className="label">Email</span>
-                <span className="value">aashrithaatimyala@gmail.com →</span>
+                <span className="value">atimyalaaashritha@gmail.com →</span>
               </a>
           
               <a className="contact-row" href="/resume.pdf" download>
